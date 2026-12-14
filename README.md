@@ -76,9 +76,5 @@ The system also generates top-3 predictions and retrieves relevant information a
 4. Execute the notebook cells sequentially.
 5. Upload a temple image to test the prediction and retrieval system.
 
-## 10. Author
-Madhurya Chowdhury
 
-B.Tech – Computer Science and Engineering
-University of Engineering and Management, Kolkata
 
